@@ -1,0 +1,47 @@
+# Python environments and build output
+.venv/
+venv/
+env/
+ENV/
+.venv-*/
+build/
+dist/
+*.egg-info/
+
+# Caches and test output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+*.pem
+*.key
+.aws/
+.agents/
+.codex/
+
+# Editor, OS and local artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+*.zip
+feedback_draft_labels.csv
+review*.csv
+
+# Keep local customer data out of Git. Only the synthetic demo CSV is included.
+/data/*
+!/data/demo/
+/data/demo/*
+!/data/demo/feedback_with_orders.csv
+novacart_batch_results.csv
