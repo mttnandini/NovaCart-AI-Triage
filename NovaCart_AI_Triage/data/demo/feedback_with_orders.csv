@@ -1,0 +1,8 @@
+feedback_id,order_id,type,text,order_status,carrier,service_level,dispatch_date,promised_date,delivered_date,outcome_known,was_late
+DEMO-F001,DEMO-O001,ticket,My package arrived three days late and I still have no response.,completed,Demo Parcel,Standard,2026-01-05,2026-01-08,2026-01-11,1,1
+DEMO-F002,DEMO-O002,ticket,Tracking has not updated since yesterday. Where is my order?,shipped,Demo Parcel,Standard,2026-01-10,2026-01-14,,0,
+DEMO-F003,DEMO-O003,review,The glass arrived broken even though the shipping box looked fine.,completed,Sample Freight,Economy,2026-01-04,2026-01-10,2026-01-09,1,0
+DEMO-F004,DEMO-O004,ticket,My package is lost. The carrier says delivered but it never showed up.,completed,Sample Freight,Expedited,2026-01-08,2026-01-10,2026-01-10,1,0
+DEMO-F005,DEMO-O005,ticket,My refund still has not posted after sending back the item.,returned,Demo Parcel,Standard,2025-12-18,2025-12-22,2025-12-22,1,0
+DEMO-F006,DEMO-O006,ticket,The coupon was accepted at checkout but I was charged full price.,placed,,,,2026-01-15,,0,
+DEMO-F007,DEMO-O007,review,Ordering was easy and everything went smoothly.,completed,Demo Parcel,Economy,2026-01-02,2026-01-08,2026-01-07,1,0
